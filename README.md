@@ -2,8 +2,7 @@
 
 ****AI Engineer • Computer Vision • LLMs • Data Engineering****
 
-I build end-to-end AI systems, from data collection and preprocessing to model development, deployment, and automation.
-
+I build end-to-end AI systems, from data collection and preprocessing to model development, API development, deployment, and automation.
 Currently building AI-powered applications, computer vision pipelines, and RAG systems while expanding my expertise in Docker, CI/CD, PHP, and WordPress.
 
 ---
@@ -18,6 +17,7 @@ Currently building AI-powered applications, computer vision pipelines, and RAG s
 - Retrieval-Augmented Generation (RAG)
 - Data Engineering & ETL
 - MLOps & AI Automation
+- Backend API Development
 - Aviation Data Processing
 
 ---
@@ -35,7 +35,7 @@ PyTorch • TensorFlow • OpenCV • YOLOv8 • Hugging Face • LangChain • 
 
 ### Data Engineering
 
-ETL Pipelines • Web Scraping • BeautifulSoup • REST APIs • Data Validation • Data Integration • JSON Processing
+ETL Pipelines • Web Scraping • BeautifulSoup • REST APIs • Data Validation • FastAPI • Data Integration • JSON Processing
 
 ### DevOps
 
