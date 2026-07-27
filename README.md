@@ -2,7 +2,8 @@
 
 ****AI Engineer • Computer Vision • LLMs • Data Engineering****
 
-I build end-to-end AI systems, from data collection and preprocessing to model development, API development, deployment, and automation.
+I build end-to-end AI systems, from data collection and preprocessing to model development, AI API development, deployment, and automation.
+
 Currently building AI-powered applications, computer vision pipelines, and RAG systems while expanding my expertise in Docker, CI/CD, PHP, and WordPress.
 
 ---
@@ -40,6 +41,13 @@ ETL Pipelines • Web Scraping • BeautifulSoup • REST APIs • Data Validati
 ### DevOps
 
 Docker • GitHub Actions • CI/CD • Linux
+
+### 🔬 Recent Projects
+
+- AI-powered RAG applications
+- Computer Vision pipelines
+- NOTAM-to-Persian Translation API (FastAPI)
+- Aviation data processing and ETL tools
 
 ---
 
