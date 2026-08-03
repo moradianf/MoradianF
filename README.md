@@ -2,7 +2,7 @@
 
 ****AI Engineer • LLMs • Computer Vision • NLP • Data Engineering****
 
-I build end-to-end AI systems—from data collection and preprocessing to model development, LLM integration, AI API development, deployment, and automation. My recent work focuses on Computer Vision, Retrieval-Augmented Generation (RAG), domain-specific NLP, and production-ready AI services.
+I build end-to-end AI systems, specializing in Computer Vision, LLM applications, NLP, Retrieval-Augmented Generation (RAG), and production-ready AI APIs.
 
 Currently building AI-powered applications, computer vision pipelines, and RAG systems while expanding my expertise in Docker, CI/CD, PHP, and WordPress.
 
@@ -17,9 +17,7 @@ Currently building AI-powered applications, computer vision pipelines, and RAG s
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - Data Engineering & ETL
-- MLOps & AI Automation
-- Domain-specific AI Systems
-  
+- MLOps & AI Automation  
 ---
 
 ## 🛠 Tech Stack
@@ -41,31 +39,22 @@ ETL Pipelines • Web Scraping • BeautifulSoup • REST APIs • Data Validati
 
 Docker • GitHub Actions • CI/CD • Linux
 
-### 🔬 Recent Projects
+## 🔬 Recent Projects
 
 - ✈️ **NOTAM → Persian Translation & Mapping Platform**
-  - FastAPI, NLP, Google Translate, Meta NLLB-200
+  - Domain-specific NLP, FastAPI, Google Translate, Meta NLLB-200
 
-- 🤖 **AI-powered Retrieval-Augmented Generation (RAG) Systems**
+- 🤖 **Retrieval-Augmented Generation (RAG) Applications**
+  - LangChain, LangGraph, LLMs
 
 - 👁️ **Computer Vision Pipelines**
-  - Detection & Recognition
+  - Object Detection, Recognition, OpenCV, YOLOv8
 
-- ⚙️ **AI APIs & Backend Services**
-  - FastAPI
+- ⚙️ **Production AI APIs**
+  - FastAPI, REST APIs, AI Service Integration
 
-- 📊 **Aviation Data Processing & ETL Pipelines**
-
----
-
-## ⭐ Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| ✈️ NOTAM → Persian Translation Platform | AI-powered aviation translation using NLP, FastAPI, Google Translate, and Meta NLLB-200 |
-| 🤖 RAG Applications | Retrieval-Augmented Generation systems with LangChain and LLMs |
-| 👁️ Computer Vision Pipelines | Object detection and image processing using OpenCV and YOLOv8 |
-
+- 📊 **Data Engineering & ETL**
+  - Data Processing, Automation, Aviation Data
 ---
 
 ## 🌱 Currently Learning
