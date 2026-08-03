@@ -1,6 +1,6 @@
 # Hi 👋 I'm Fatemeh Moradian
 
-****AI Engineer • Computer Vision • LLMs • Data Engineering****
+****AI Engineer • LLMs • Computer Vision • NLP • Data Engineering****
 
 I build end-to-end AI systems—from data collection and preprocessing to model development, LLM integration, AI API development, deployment, and automation. My recent work focuses on Computer Vision, Retrieval-Augmented Generation (RAG), domain-specific NLP, and production-ready AI services.
 
@@ -19,6 +19,7 @@ Currently building AI-powered applications, computer vision pipelines, and RAG s
 - Data Engineering & ETL
 - MLOps & AI Automation
 - Domain-specific AI Systems
+  
 ---
 
 ## 🛠 Tech Stack
@@ -42,16 +43,28 @@ Docker • GitHub Actions • CI/CD • Linux
 
 ### 🔬 Recent Projects
 
-- ✈️ NOTAM → Persian Translation & Mapping Platform
-  (FastAPI, NLP, Google Translate, Meta NLLB-200)
+- ✈️ **NOTAM → Persian Translation & Mapping Platform**
+  - FastAPI, NLP, Google Translate, Meta NLLB-200
 
-- 🤖 AI-powered Retrieval-Augmented Generation (RAG) Systems
+- 🤖 **AI-powered Retrieval-Augmented Generation (RAG) Systems**
 
-- 👁️ Computer Vision Pipelines for Detection & Recognition
+- 👁️ **Computer Vision Pipelines**
+  - Detection & Recognition
 
-- ⚙️ AI APIs and Backend Services with FastAPI
+- ⚙️ **AI APIs & Backend Services**
+  - FastAPI
 
-- 📊 Aviation Data Processing & ETL Pipelines
+- 📊 **Aviation Data Processing & ETL Pipelines**
+
+---
+
+## ⭐ Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| ✈️ NOTAM → Persian Translation Platform | AI-powered aviation translation using NLP, FastAPI, Google Translate, and Meta NLLB-200 |
+| 🤖 RAG Applications | Retrieval-Augmented Generation systems with LangChain and LLMs |
+| 👁️ Computer Vision Pipelines | Object detection and image processing using OpenCV and YOLOv8 |
 
 ---
 
@@ -59,6 +72,7 @@ Docker • GitHub Actions • CI/CD • Linux
 
 - Production AI Deployment
 - Advanced CI/CD Workflows
+- Docker & Containerization
 - PHP Development
 - WordPress Development
 
