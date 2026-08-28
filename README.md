@@ -2,9 +2,9 @@
 
 ****AI Engineer • LLMs • Computer Vision • NLP • Data Engineering****
 
-I build end-to-end AI systems, specializing in Computer Vision, LLM applications, NLP, Retrieval-Augmented Generation (RAG), and production-ready AI APIs.
+I build end-to-end AI systems—from data collection and preprocessing to model development, LLM integration, AI API development, deployment, and automation. My recent work focuses on Computer Vision, Retrieval-Augmented Generation (RAG), domain-specific NLP, data pipelines, and production-ready AI services.
 
-Currently building AI-powered applications, computer vision pipelines, and RAG systems while expanding my expertise in Docker, CI/CD, PHP, and WordPress.
+Currently building AI-powered applications, computer vision pipelines, RAG systems, and large-scale data collection pipelines while expanding my expertise in Docker, CI/CD, PHP, and WordPress.
 
 ---
 
@@ -17,7 +17,10 @@ Currently building AI-powered applications, computer vision pipelines, and RAG s
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - Data Engineering & ETL
-- MLOps & AI Automation  
+- MLOps & AI Automation
+- Web Scraping & Data Collection
+- Domain-specific AI Systems
+  
 ---
 
 ## 🛠 Tech Stack
@@ -33,7 +36,7 @@ PyTorch • TensorFlow • OpenCV • YOLOv8 • Hugging Face • LangChain • 
 
 ### Data Engineering
 
-ETL Pipelines • Web Scraping • BeautifulSoup • REST APIs • Data Validation • FastAPI • Data Integration • JSON Processing
+ETL Pipelines • Web Scraping • Playwrigh • BeautifulSoup • REST APIs • Data Validation • FastAPI • MySQL • Data Integration • JSON Processing
 
 ### DevOps
 
@@ -42,19 +45,18 @@ Docker • GitHub Actions • CI/CD • Linux
 ## 🔬 Recent Projects
 
 - ✈️ **NOTAM → Persian Translation & Mapping Platform**
-  - Domain-specific NLP, FastAPI, Google Translate, Meta NLLB-200
+  - FastAPI, NLP, Google Translate, Meta NLLB-200
 
-- 🤖 **Retrieval-Augmented Generation (RAG) Applications**
-  - LangChain, LangGraph, LLMs
+- 🌤️ **Wunderground Historical Weather Data Pipeline**
+  - Python, Playwright, MySQL, Multiprocessing, Web Scraping
+
+- 🤖 **AI-powered Retrieval-Augmented Generation (RAG) Systems**
 
 - 👁️ **Computer Vision Pipelines**
-  - Object Detection, Recognition, OpenCV, YOLOv8
+  - Detection & Recognition using OpenCV and YOLOv8
 
-- ⚙️ **Production AI APIs**
-  - FastAPI, REST APIs, AI Service Integration
-
-- 📊 **Data Engineering & ETL**
-  - Data Processing, Automation, Aviation Data
+- ⚙️ **AI APIs & Backend Services**
+  - FastAPI
 ---
 
 ## 🌱 Currently Learning
