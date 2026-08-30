@@ -1,6 +1,6 @@
 # Hi 👋 I'm Fatemeh Moradian
 
-****AI Engineer • LLMs • Computer Vision • NLP • Data Engineering****
+****AI Engineer • LLMs • Computer Vision • NLP • Data Engineering • Backend APIs****
 
 I build end-to-end AI systems—from data collection and preprocessing to model development, LLM integration, AI API development, deployment, and automation. My recent work focuses on Computer Vision, Retrieval-Augmented Generation (RAG), domain-specific NLP, data pipelines, and production-ready AI services.
 
@@ -44,6 +44,11 @@ Docker • GitHub Actions • CI/CD • Linux
 
 ## 🔬 Recent Projects
 
+- ✈️ **FIDS Airport Crawler & Flight Data API**
+  - Python, BeautifulSoup, FastAPI, REST API, Web Scraping, Data Processing
+  - Automated airport discovery, flight-status classification, JSON storage,
+    token-based API authentication, and automated crawling
+    
 - ✈️ **NOTAM → Persian Translation & Mapping Platform**
   - FastAPI, NLP, Google Translate, Meta NLLB-200
 
