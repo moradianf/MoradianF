@@ -3,7 +3,6 @@
 **AI Engineer • LLMs • Computer Vision • NLP • Data Engineering • Backend APIs**
 
 I build end-to-end AI systems, specializing in **Computer Vision, LLMs, RAG, and NLP**. My work spans data pipelines, model development, AI-powered APIs, and deployment.
-
 Currently exploring production-ready AI solutions while expanding my skills in Docker, CI/CD, and backend development.
 
 ---
@@ -42,9 +41,6 @@ Docker • GitHub Actions • CI/CD • Linux
 
 - 👁️ **Computer Vision Pipelines**
   - Detection & Recognition using OpenCV and YOLOv8
-
-- ⚙️ **AI APIs & Backend Services**
-  - FastAPI
 
 ---
 
