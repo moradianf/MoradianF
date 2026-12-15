@@ -1,26 +1,11 @@
 # Hi 👋 I'm Fatemeh Moradian
 
-****AI Engineer • LLMs • Computer Vision • NLP • Data Engineering • Backend APIs****
+**AI Engineer • LLMs • Computer Vision • NLP • Data Engineering • Backend APIs**
 
-I build end-to-end AI systems—from data collection and preprocessing to model development, LLM integration, AI API development, deployment, and automation. My recent work focuses on Computer Vision, Retrieval-Augmented Generation (RAG), domain-specific NLP, data pipelines, and production-ready AI services.
+I build end-to-end AI systems, specializing in **Computer Vision, LLMs, RAG, and NLP**. My work spans data pipelines, model development, AI-powered APIs, and deployment.
 
-Currently building AI-powered applications, computer vision pipelines, RAG systems, and large-scale data collection pipelines while expanding my expertise in Docker, CI/CD, PHP, and WordPress.
+Currently exploring production-ready AI solutions while expanding my skills in Docker, CI/CD, and backend development.
 
----
-
-## 🚀 Focus Areas
-
-- Artificial Intelligence
-- Computer Vision
-- AI API Development
-- Natural Language Processing (NLP)
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Data Engineering & ETL
-- MLOps & AI Automation
-- Web Scraping & Data Collection
-- Domain-specific AI Systems
-  
 ---
 
 ## 🛠 Tech Stack
@@ -32,11 +17,11 @@ Currently building AI-powered applications, computer vision pipelines, RAG syste
 
 ### AI & Machine Learning
 
-PyTorch • TensorFlow • OpenCV • YOLOv8 • Hugging Face • LangChain • LangGraph • Scikit-learn • NLP • Transformers • NumPy • Pandas • Matplotlib
+PyTorch • TensorFlow • OpenCV • YOLOv8 • Hugging Face • LangChain • LangGraph • Scikit-learn • Transformers
 
-### Data Engineering
+### Data & Backend
 
-ETL Pipelines • Web Scraping • Playwrigh • BeautifulSoup • REST APIs • Data Validation • FastAPI • MySQL • Data Integration • JSON Processing
+Pandas • NumPy • FastAPI • REST APIs • Web Scraping • BeautifulSoup • Playwright • ETL • MySQL
 
 ### DevOps
 
@@ -45,9 +30,7 @@ Docker • GitHub Actions • CI/CD • Linux
 ## 🔬 Recent Projects
 
 - ✈️ **FIDS Airport Crawler & Flight Data API**
-  - Python, BeautifulSoup, FastAPI, REST API, Web Scraping, Data Processing
-  - Automated airport discovery, flight-status classification, JSON storage,
-    token-based API authentication, and automated crawling
+  - Automated flight data collection, classification, and API development.
     
 - ✈️ **NOTAM → Persian Translation & Mapping Platform**
   - FastAPI, NLP, Google Translate, Meta NLLB-200
@@ -62,15 +45,6 @@ Docker • GitHub Actions • CI/CD • Linux
 
 - ⚙️ **AI APIs & Backend Services**
   - FastAPI
----
-
-## 🌱 Currently Learning
-
-- Production AI Deployment
-- Advanced CI/CD Workflows
-- Docker & Containerization
-- PHP Development
-- WordPress Development
 
 ---
 
